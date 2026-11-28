@@ -645,3 +645,10 @@ drawing code can also render at other resolutions.
 - Scenarios for 4G connected (basic and high load), no SIM, no service,
   weak signal, charging, low battery, notification, and incoming call.
 - Panel rotation previews at 0 / 90 / 180 / 270 degrees.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 __tkz__
+
