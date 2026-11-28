@@ -1,0 +1,7 @@
+# Simulated /var/run/lcd-dashboard/view for the x64 preview.
+# Colours are fixed to the badge_image.svg palette; the stock color_* keys are
+# accepted but ignored by the replacement renderer.
+rotation=0
+# The replacement uses these two slots for the footer lines.
+bottom1=ssid
+bottom2=ip

@@ -1,0 +1,7 @@
+# Simulated /etc/config/lcd-dashboard render settings for the preview.
+config dashboard 'main'
+	# option rotation '90'
+	option aa 'off'
+	option aa_softness '0.35'
+	option min_stroke '1.0'
+	option text_mode 'auto'
