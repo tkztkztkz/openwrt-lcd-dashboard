@@ -120,7 +120,7 @@ AA の ON/OFF、エッジ幅、最小線幅を変更できます。既定は
 ### x64 プレビュー
 
 ```sh
-git clone <this-repository>
+git clone https://github.com/tkztkztkz/openwrt-lcd-dashboard.git
 cd openwrt-lcd-dashboard
 
 ./build.sh

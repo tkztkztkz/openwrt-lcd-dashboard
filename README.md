@@ -127,7 +127,7 @@ No external libraries need to be installed.
 ### x64 preview
 
 ```sh
-git clone <this-repository>
+git clone https://github.com/tkztkztkz/openwrt-lcd-dashboard.git
 cd openwrt-lcd-dashboard
 
 ./build.sh
